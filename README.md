@@ -2,6 +2,12 @@
 
 설치 없이 브라우저에서 실행하는 Canvas 게임 프로토타입입니다.
 
+## 온라인 플레이
+
+GitHub Pages 배포가 완료되면 다음 주소에서 바로 플레이할 수 있습니다.
+
+https://rwnsgh.github.io/space_trash_cleaner/
+
 ## 실행
 
 `index.html`을 브라우저로 열거나 정적 서버에서 제공하세요.
