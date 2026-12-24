@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <title>궤도 청소부: Space Trash Cleaner</title>
-  <link rel="stylesheet" href="style.css?v=10" />
+  <link rel="stylesheet" href="style.css?v=11" />
 </head>
 <body>
   <main class="shell prestart">
@@ -17,7 +17,7 @@
           <h1>궤도 청소부</h1>
           <p>폐기된 위성 부품을 부수고, 수거하고, 기지에 귀환하세요.</p>
           <div class="controls"><span><b>WASD</b> 이동</span><span><b>E</b> 공격</span><span><b>SPACE</b> 수거</span><span><b>Q</b> 귀환</span></div>
-          <button id="startBtn">작전 시작</button>
+          <button id="startBtn" onclick="startGame()">작전 시작</button>
         </div>
       </div>
       <div id="shop" class="shop hidden"></div>
@@ -32,6 +32,6 @@
       <div class="side-actions"><button id="baseBtn">기지로 귀환 <kbd>Q</kbd></button><button id="skillBtn" class="ghost">스킬 트리</button><button id="weaponBtn" class="ghost">무기 상점</button><button id="helpBtn" class="ghost">도움말</button></div>
     </aside>
   </main>
-  <script src="game.js?v=10"></script>
+  <script src="game.js?v=11"></script>
 </body>
 </html>
