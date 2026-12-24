@@ -46,3 +46,4 @@ const tankBaseUpdate=update;const keyMap={ArrowUp:'w',ArrowDown:'s',ArrowLeft:'a
 const turnBoostBase=update;update=function(dt){turnBoostBase(dt);if(keys.has('a'))aimAngle-=dt*5;if(keys.has('d'))aimAngle+=dt*5;player.angle=aimAngle}
 const tunedTurnBase=update;update=function(dt){tunedTurnBase(dt);if(keys.has('a'))aimAngle+=dt*.3;if(keys.has('d'))aimAngle-=dt*.3;player.angle=aimAngle}
 const tunedTurnBase2=update;update=function(dt){tunedTurnBase2(dt);if(keys.has('a'))aimAngle+=dt*.3;if(keys.has('d'))aimAngle-=dt*.3;player.angle=aimAngle}
+state.speed*=2/3
