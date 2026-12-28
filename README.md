@@ -15,7 +15,7 @@ https://rwnsgh.github.io/space_trash_cleaner/
 ## 조작
 
 - `W A S D`: 인공위성 이동
-- `E`: 장착 무기 발사
+- 마우스 클릭: 장착 무기 발사
 - `SPACE`: 체력이 0이 된 우주 쓰레기 수거
 - `Q` 길게 누르기: 기지 귀환
 
