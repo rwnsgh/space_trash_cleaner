@@ -1,6 +1,6 @@
 const canvas=document.getElementById('game'),ctx=canvas.getContext('2d');
 const W=canvas.width,H=canvas.height,keys=new Set();
-const state={started:false,money:0,orbit:1,fuel:100,maxFuel:100,hp:100,maxHp:100,capacity:8,cargo:[],speed:190,damage:1,eff:1,spawnRate:5,common:0.28,rare:0.07,sell:1,weapon:'기관단총',weaponLevel:1,shootCd:0,collect:0,returning:0,invuln:0,shake:0,score:0};
+const state={started:false,money:0,orbit:1,fuel:100,maxFuel:100,hp:100,maxHp:100,capacity:8,cargo:[],speed:130,damage:1,eff:1,spawnRate:5,common:0.28,rare:0.07,sell:1,weapon:'기관단총',weaponLevel:1,shootCd:0,collect:0,returning:0,invuln:0,shake:0,score:0};
 const player={x:W/2,y:H/2,r:18,angle:0};let debris=[],bullets=[],particles=[],stars=Array.from({length:120},()=>({x:Math.random()*W,y:Math.random()*H,s:Math.random()*1.6+.3,a:Math.random()}));
 const $=id=>document.getElementById(id); const clamp=(n,a,b)=>Math.max(a,Math.min(b,n));
 function toast(t){$('toast').textContent=t;$('toast').classList.add('show');clearTimeout(toast.t);toast.t=setTimeout(()=>$('toast').classList.remove('show'),1800)}
