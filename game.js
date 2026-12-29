@@ -56,3 +56,4 @@ const collisionBase=update;update=function(dt){let collision=false;if(state.star
 const fuelCollisionBase=update;update=function(dt){let collision=false;if(state.started&&$('shop').classList.contains('hidden')&&state.invuln<=0&&!keys.has(' ')){collision=debris.some(d=>!d.dead&&Math.hypot(d.x-player.x,d.y-player.y)<player.r+d.r);if(collision)state.invuln=999}fuelCollisionBase(dt);if(collision){state.fuel=Math.max(0,state.fuel-20);state.invuln=2;state.shake=.25}}
 state.speed*=2
 let firing=false;canvas.onmousedown=e=>{if(e.button===0){firing=true;attack()}};canvas.onmouseup=e=>{if(e.button===0)firing=false};canvas.onmouseleave=()=>firing=false;const holdFireBase=update;update=function(dt){holdFireBase(dt);if(firing)attack()}
+Object.defineProperty(state,'hp',{configurable:true,get:()=>state.maxHp,set:()=>{}})
