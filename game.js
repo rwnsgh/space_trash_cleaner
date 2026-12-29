@@ -70,4 +70,5 @@ const fastPathDrawBase=draw;draw=function(){fastPathDrawBase();if(!state.started
 const mouseAimFinalBase=update;update=function(dt){mouseAimFinalBase(dt);if(state.started&&$('shop').classList.contains('hidden'))player.angle=Math.atan2(mouse.y-player.y,mouse.x-player.x)}
 attack=function(){if(state.shootCd>0)return;const a=Math.atan2(mouse.y-player.y,mouse.x-player.x);player.angle=a;state.shootCd=state.weapon==='기관단총'?0.2:state.weapon==='레이저'?.7:1;bullets.push({x:player.x+Math.cos(a)*36,y:player.y+Math.sin(a)*36,vx:Math.cos(a)*520,vy:Math.sin(a)*520,life:1.2,dmg:state.damage+(state.weapon==='RPG'?3:0),expl:state.weapon==='RPG'})}
 const mouseAimDrawBase=draw;draw=function(){if(state.started&&$('shop').classList.contains('hidden'))player.angle=Math.atan2(mouse.y-player.y,mouse.x-player.x);mouseAimDrawBase()}
+Object.defineProperty(player,'angle',{configurable:true,get:()=>Math.atan2(mouse.y-player.y,mouse.x-player.x),set:()=>{}})
 const baseSkillItems=skillItems;skillItems=function(){const half=['연료 탱크','효율 코팅','수거 용량','판매 계약','지원 컨테이너 신호'];return baseSkillItems().map(x=>half.includes(x.name)?{...x,cost:Math.ceil(x.cost/2)}:x)}
