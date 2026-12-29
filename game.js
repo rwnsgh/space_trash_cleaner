@@ -57,3 +57,4 @@ const fuelCollisionBase=update;update=function(dt){let collision=false;if(state.
 state.speed*=2
 let firing=false;canvas.onmousedown=e=>{if(e.button===0){firing=true;attack()}};canvas.onmouseup=e=>{if(e.button===0)firing=false};canvas.onmouseleave=()=>firing=false;const holdFireBase=update;update=function(dt){holdFireBase(dt);if(firing)attack()}
 Object.defineProperty(state,'hp',{configurable:true,get:()=>state.maxHp,set:()=>{}})
+const syncFuelBase=update;update=function(dt){syncFuelBase(dt);if(state.started&&$('shop').classList.contains('hidden'))drawUI()}
