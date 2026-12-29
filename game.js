@@ -58,3 +58,4 @@ state.speed*=2
 let firing=false;canvas.onmousedown=e=>{if(e.button===0){firing=true;attack()}};canvas.onmouseup=e=>{if(e.button===0)firing=false};canvas.onmouseleave=()=>firing=false;const holdFireBase=update;update=function(dt){holdFireBase(dt);if(firing)attack()}
 Object.defineProperty(state,'hp',{configurable:true,get:()=>state.maxHp,set:()=>{}})
 const syncFuelBase=update;update=function(dt){syncFuelBase(dt);if(state.started&&$('shop').classList.contains('hidden'))drawUI()}
+const baseSkillItems=skillItems;skillItems=function(){const half=['연료 탱크','효율 코팅','수거 용량','판매 계약','지원 컨테이너 신호'];return baseSkillItems().map(x=>half.includes(x.name)?{...x,cost:Math.ceil(x.cost/2)}:x)}
